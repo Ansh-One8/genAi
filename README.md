@@ -1,4 +1,9 @@
 <img width="450" height="331" alt="CodingJimCarreyGIFbyPERFECTL00P" src="https://github.com/user-attachments/assets/517eed01-b89b-4dd6-a5b1-a3c967634348" />
+
+
+
+
+
 # GenAI — Learning & Building with Generative AI
 
 A hands-on repository documenting my journey into **Generative AI, LangChain, Prompt Engineering, LLMs, and Retrieval-Augmented Generation (RAG)**.
